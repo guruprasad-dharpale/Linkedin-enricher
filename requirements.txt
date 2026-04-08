@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+instructor
+openai
+pydantic
+python-multipart  # Required for handling form data/pastes
+python-dotenv
+google-genai
+jsonref
